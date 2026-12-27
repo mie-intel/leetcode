@@ -35,9 +35,7 @@ impl Solution {
 
         let mut answer = 0;
 
-        // lakuin binser 2 kali
         for i in 0..len {
-            // binser kiri
             let mut l: i32 = i as i32;
             let mut r: i32 = i as i32 + len as i32 - 1;
 
