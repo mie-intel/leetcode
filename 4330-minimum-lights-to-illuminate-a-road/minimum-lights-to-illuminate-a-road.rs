@@ -9,13 +9,12 @@ impl Solution {
                 v[min(lights.len() - 1, i + lights[i] as usize) + 1 as usize] -= 1;
             }
         }
-        for i in 1..lights.len() {
-            v[i] += v[i - 1];
-        }
         let mut answer: i32 = 0;
         let mut cnt: i32 = 0;
         for i in 0..lights.len() {
-            print!("{} ", v[i]);
+            if i > 0 {
+                v[i] += v[i - 1];
+            }
             if v[i] == 0 {
                 cnt += 1;
             } else {
