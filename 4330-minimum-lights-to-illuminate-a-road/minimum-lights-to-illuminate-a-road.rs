@@ -18,11 +18,11 @@ impl Solution {
             if v[i] == 0 {
                 cnt += 1;
             } else {
-                answer += cnt / 3 + (cnt % 3 != 0) as i32;
+                answer += (cnt + 2) / 3;
                 cnt = 0;
             }
         }
-        answer += cnt / 3 + (cnt % 3 != 0) as i32;
+        answer += (cnt + 2) / 3;
         answer
     }
 }
